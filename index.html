@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEAD RONIN — play free in your browser</title>
+<meta name="description" content="A bloody arcade pixel-art zombie game starring a samurai. Slash, dash and survive the night. Free and open source.">
+<meta property="og:title" content="DEAD RONIN">
+<meta property="og:description" content="Slash. Dash. Survive. A bloody arcade pixel-art zombie game — play free in your browser.">
+<meta property="og:image" content="https://toltecs101.github.io/dead-ronin/media/poster.jpg">
+<meta property="og:url" content="https://toltecs101.github.io/dead-ronin/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0612">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0a0612; --ink:#f4ecff; --dim:#c8b8e8; --mute:#9a8ac0; --red:#e0182f; --deep:#2a0818; --gold:#ffe070; --line:#2a1c3c; }
+  * { box-sizing: border-box; }
+  html { color-scheme: dark; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:'VT323', ui-monospace, monospace; font-size:22px; line-height:1.25;
+    background-image: radial-gradient(ellipse at 50% -10%, #2a0c22 0%, transparent 60%), repeating-linear-gradient(0deg, rgba(0,0,0,.18) 0 1px, transparent 1px 3px); }
+  a { color:var(--gold); }
+  .wrap { max-width:1040px; margin:0 auto; padding:28px 18px 56px; }
+  header { text-align:center; margin:8px 0 22px; }
+  h1 { font-family:'Silkscreen', monospace; font-weight:700; font-size:clamp(44px, 11vw, 104px); line-height:.95; margin:0; color:var(--red);
+    letter-spacing:.02em; text-shadow: 4px 4px 0 var(--deep), 0 0 0 #12040a; position:relative; display:inline-block; }
+  h1::after { content:''; position:absolute; left:6%; right:6%; top:100%; height:14px;
+    background: repeating-linear-gradient(90deg, var(--red) 0 3px, transparent 3px 19px, var(--red) 19px 21px, transparent 21px 37px);
+    -webkit-mask: linear-gradient(#000, transparent); mask: linear-gradient(#000, transparent); }
+  .tag { font-family:'Silkscreen', monospace; color:#ffd0a0; letter-spacing:.18em; font-size:clamp(14px, 3vw, 20px); margin-top:26px; }
+  .video { position:relative; border:3px solid #12040a; outline:2px solid var(--line); background:#000; aspect-ratio:16/9; }
+  .video video { display:block; width:100%; height:100%; image-rendering:pixelated; }
+  .cta { display:flex; flex-wrap:wrap; gap:14px; justify-content:center; margin:26px 0 8px; }
+  .btn { font-family:'Silkscreen', monospace; font-weight:700; text-decoration:none; text-transform:uppercase; display:inline-block;
+    padding:16px 30px; font-size:clamp(18px, 4vw, 26px); border:3px solid #12040a; box-shadow:5px 5px 0 #12040a; transition:transform .06s, box-shadow .06s; }
+  .btn:active { transform:translate(4px,4px); box-shadow:1px 1px 0 #12040a; }
+  .play { background:var(--red); color:#fff; }
+  .play:hover { background:#ff2a42; }
+  .src { background:#1c1430; color:var(--dim); }
+  .src:hover { background:#271c42; color:#fff; }
+  .note { text-align:center; color:var(--mute); font-size:19px; margin:4px 0 0; }
+  section { margin-top:44px; }
+  h2 { font-family:'Silkscreen', monospace; font-size:20px; letter-spacing:.12em; color:var(--gold); margin:0 0 14px; border-bottom:2px solid var(--line); padding-bottom:8px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:14px; }
+  .card { background:#120c20; border:2px solid var(--line); padding:14px 16px; }
+  .card b { font-family:'Silkscreen', monospace; font-weight:400; color:#fff; font-size:15px; letter-spacing:.06em; display:block; margin-bottom:6px; }
+  .card p { margin:0; color:var(--dim); }
+  table { width:100%; border-collapse:collapse; }
+  td { padding:7px 4px; border-bottom:1px dashed var(--line); vertical-align:top; }
+  td:first-child { color:var(--gold); white-space:nowrap; padding-right:18px; width:1%; }
+  kbd { font-family:inherit; background:#1c1430; border:1px solid #3a2c56; border-bottom-width:3px; padding:0 6px; color:#fff; }
+  footer { margin-top:52px; text-align:center; color:var(--mute); font-size:19px; }
+  footer .brand { font-family:'Silkscreen', monospace; letter-spacing:.2em; color:var(--dim); font-size:14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>DEAD RONIN</h1>
+    <div class="tag">SLASH. DASH. SURVIVE.</div>
+  </header>
+
+  <div class="video">
+    <video src="media/trailer.mp4" poster="media/poster.jpg" controls playsinline preload="metadata"></video>
+  </div>
+
+  <div class="cta">
+    <a class="btn play" href="play/">▶ Play now</a>
+    <a class="btn src" href="https://github.com/Toltecs101/dead-ronin">Source code</a>
+  </div>
+  <p class="note">Free, no download, no sign-up. Works with a keyboard and mouse, or on your phone held sideways.</p>
+
+  <section>
+    <h2>THE NIGHT</h2>
+    <div class="grid">
+      <div class="card"><b>BLADE WORK</b><p>A three-hit slash combo, a dash that cuts through crowds, and a crimson wave that slices down a whole lane.</p></div>
+      <div class="card"><b>BLOOD ARTS</b><p>Trigger the red aura for bloodlust, drop a nuke when the street fills up, and fill the moon to unleash MOONFALL.</p></div>
+      <div class="card"><b>THE HORDE</b><p>Runners, spitters, bloaters and brutes, with an Oni demon boss every fifth wave. Stack combos for the announcer.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>CONTROLS</h2>
+    <table>
+      <tr><td>Move / aim</td><td><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> to move, mouse to aim</td></tr>
+      <tr><td>Slash</td><td>Click (three in a row for the combo)</td></tr>
+      <tr><td>Dash</td><td><kbd>Space</kbd></td></tr>
+      <tr><td>Blood aura</td><td><kbd>E</kbd></td></tr>
+      <tr><td>Crimson wave</td><td><kbd>Q</kbd> or right-click</td></tr>
+      <tr><td>Nuke / Moonfall</td><td><kbd>F</kbd> / <kbd>R</kbd></td></tr>
+      <tr><td>Pause · sound · voice</td><td><kbd>Esc</kbd> · <kbd>M</kbd> · <kbd>V</kbd></td></tr>
+      <tr><td>Phone</td><td>Left thumb moves, right thumb aims, buttons on the right for slash, dash, wave, aura and moonfall</td></tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>OPEN SOURCE</h2>
+    <p style="color:var(--dim);margin:0">DEAD RONIN is free and open source under the MIT license. The whole game is one HTML file with its sprites and announcer voice packed inside, and every note of music and every sound effect is synthesized live with WebAudio. Read it, fork it, mod it, or open a pull request on <a href="https://github.com/Toltecs101/dead-ronin">GitHub</a>.</p>
+  </section>
+
+  <footer>
+    <div class="brand">A VOIDMONKX GAME</div>
+  </footer>
+</div>
+</body>
+</html>
